@@ -37,7 +37,7 @@ for (let i = 1; i <= 10; i = i + 1) {
 
      console.log("Acesso liberado!");*/
 
-      const leitor = require("prompt-sync")();
+      /*const leitor = require("prompt-sync")();
 
       let idade;
 
@@ -45,4 +45,6 @@ for (let i = 1; i <= 10; i = i + 1) {
         idade = Number(leitor("Digite a idade (de 0 a 110):"));
       } while (idade < 0 || idade > 110|| isNaN(idade));
 
-      console.log(`Idade registrada: ${idade}`);
+      console.log(`Idade registrada: ${idade}`);*/
+
+      
